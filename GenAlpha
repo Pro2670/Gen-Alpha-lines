@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Gem Alpha Line Creator</title>
+    <style>
+        body {
+            background: #111;
+            color: white;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding-top: 50px;
+        }
+
+        button {
+            padding: 12px 24px;
+            font-size: 18px;
+            cursor: pointer;
+            border-radius: 10px;
+            border: none;
+        }
+
+        #output {
+            margin-top: 30px;
+            font-size: 28px;
+            min-height: 50px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>😎 Gem Alpha Line Creator 😎</h1>
+    <button onclick="generateLine()">Generate Vibes</button>
+
+    <div id="output"></div>
+
+    <script>
+        const words1 = [
+            "Pussy Wagon",
+            "Chicken Nugget",
+            "Sigma Goblin",
+            "Alpha Potato",
+            "Turbo Goose",
+            "Quantum Frog"
+        ];
+
+        const words2 = [
+            "😎", "💩", "👻", "🔥", "🚀", "🗿", "💀", "✨"
+        ];
+
+        const actions = [
+            "is cooking",
+            "has entered the chat",
+            "is absolutely vibing",
+            "just unlocked god mode",
+            "is built different",
+            "cannot be stopped"
+        ];
+
+        function generateLine() {
+            const w1 = words1[Math.floor(Math.random() * words1.length)];
+            const emoji = words2[Math.floor(Math.random() * words2.length)];
+            const action = actions[Math.floor(Math.random() * actions.length)];
+
+            document.getElementById("output").innerHTML =
+                `${w1} ${emoji} ${action}!`;
+        }
+    </script>
+
+</body>
+</html>
